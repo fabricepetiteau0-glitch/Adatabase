@@ -31,3 +31,7 @@ VENTE(<ins>idNumObjetVente</ins>, DateVente, PrixBoutique)
 ### ATELIER
 
 ATELIER( <ins>idAnimAtelier</ins>, NomBenevoles, dateAtelier, tempAtelier, nombrePlace, #idNumObjet, #idNumBenevoles)
+
+### Competence
+
+COMPETENCE (<ins>idCompetence</ins>)
