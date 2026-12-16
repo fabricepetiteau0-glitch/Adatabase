@@ -42,12 +42,11 @@
 |      NOM        |  DESCRIPTION     |   TYPE    |   TAILLE |  CONTRAINTES |           REMARQUES          |
 |-----------------|----------------- |---------- |----------|--------------|------------------------------|
 | idNumObjetRepar | Numéro objet     | Numérique |          | Identifiant  | Clef primaire                |
-| NomBenevole     | Nom benevole     | Texte     |    50    | Obligatoire  |                              |
 | HeureRéparation | Heure réparation | Numérique |          | Obligatoire  | Heure temps passé            |
 | RéparationEchec | Réparation échoue| Texte     |    50    | Obligatoire  | Réparation échoue recyclage  |
 |                 |                  |           |          |              |                              |
 
-## 6. Boutique
+## 6. Vente
 
 |      NOM        | DESCRIPTION       |  TYPE     |  TAILLE  |  CONTRAINTES |          REMARQUES           |
 |-----------------|-------------------|-----------|----------|--------------|------------------------------|
@@ -71,8 +70,8 @@
 |-----------------|-------------------|-----------|----------|--------------|------------------------------|
 | idAnimAtelier   | Le nom animation  | Numérique |          | Identifiant  | Clef primaire                |
 | NomBénévoles    | Nom Bénévoles     | Texte     |          | Obligatoire  | Nom  Bénévoles               |
-| DateAtelier     | Date Atelier      | Date      |    50    | Obligatoire  | Adresse des Bénévoles        |
-| TempAtelier     | Temps Atelier     | Numérique |    50    | Obligatoire  |  Compétence d'un bénévole    |
+| DateAtelier     | Date Atelier      | Date      |    50    | Obligatoire  |                              |
+| TempAtelier     | Temps Atelier     | Numérique |    50    | Obligatoire  |                              |
 | NombrePlace     | Nombre de place   | Numérique |          | Obligatoire  | Nombre de place Atelier      |
 | PrésenceAtelier | Présence Atelier  | Booléen   |          | Obligatoire  | Présent ou non présent       |
 |                 |                   |           |          |              |                              |
@@ -83,6 +82,8 @@
 |-------------------|---------------------|-----------|----------|--------------|------------------------------|
 | idCompétenceBénev | Compétence Bénévole | Texte     |    50    | Identifiant  | Clef primaire                |
 |                   |                     |           |          |              |                              |
+
+
 
 
 ## 8. Explication des colonnes
